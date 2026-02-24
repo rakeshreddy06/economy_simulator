@@ -1,0 +1,8 @@
+interface:
+  display_name: "Tech Design Updater"
+  short_description: "Log technical design decisions"
+  default_prompt: "Use $tech-design-updater to record today’s technical design decisions in technical_design.md."
+
+policy:
+  allow_implicit_invocation: true
+
